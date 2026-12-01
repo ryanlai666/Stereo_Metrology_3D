@@ -134,8 +134,12 @@ def pixels_to_normalized(K: np.ndarray, uv: np.ndarray, dist: np.ndarray | None 
     return undistort_normalized(xd, dist)
 
 
-def look_at(eye: np.ndarray, target: np.ndarray, up: np.ndarray = np.array([0.0, -1.0, 0.0])):
-    """World->camera (R, t) for a camera at `eye` looking at `target` (y axis points down in image)."""
+def look_at(eye: np.ndarray, target: np.ndarray, up: np.ndarray | None = None):
+    """World->camera (R, t) for a camera at `eye` looking at `target` (y axis points down in image).
+
+    `up` defaults to (0, -1, 0).
+    """
+    up = np.array([0.0, -1.0, 0.0]) if up is None else np.asarray(up, dtype=float)
     eye = np.asarray(eye, dtype=float)
     z = np.asarray(target, dtype=float) - eye
     z /= np.linalg.norm(z)

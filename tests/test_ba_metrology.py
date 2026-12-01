@@ -88,7 +88,7 @@ def test_cpp_sgm_is_bit_identical_to_python():
     cpp = pytest.importorskip("stereo3d.stereo3d_cpp")
     import cv2
 
-    from stereo3d.stereo.sgm import SGMParams, census, census_cost_volume, aggregate, sgm
+    from stereo3d.stereo.sgm import SGMParams, aggregate, census, census_cost_volume, sgm
 
     rng = np.random.default_rng(3)
     base = cv2.resize(rng.integers(0, 256, (40, 70)).astype(np.float32), (150, 80)).astype(np.uint8)

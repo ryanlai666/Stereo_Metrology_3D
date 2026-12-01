@@ -98,7 +98,7 @@ def levenberg_marquardt(
     converged = False
     J = jac(x) if jac is not None else numeric_jacobian(fun, x, r)
     it = 0
-    for it in range(1, max_iter + 1):
+    for it in range(1, max_iter + 1):  # noqa: B007 - `it` is reported as n_iter after the loop
         g = J.T @ r
         if np.max(np.abs(g)) < gtol:
             converged = True
