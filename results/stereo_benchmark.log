@@ -1,0 +1,31 @@
+Q Adirondack   D= 80 cpp bad2=3.65 t1=0.172 t4=0.108 | cv bad2=8.81 t1=0.093 | py t=2.03 same=True | bm bad2=6.66
+Q ArtL         D= 64 cpp bad2=11.06 t1=0.040 t4=0.025 | cv bad2=22.50 t1=0.020 | py t=0.40 same=True | bm bad2=12.35
+Q Jadeplant    D=160 cpp bad2=15.48 t1=0.297 t4=0.182 | cv bad2=30.34 t1=0.143 | py t=4.50 same=True | bm bad2=18.17
+Q Motorcycle   D= 80 cpp bad2=5.71 t1=0.226 t4=0.119 | cv bad2=6.01 t1=0.125 | py t=2.25 same=True | bm bad2=6.55
+Q MotorcycleE  D= 80 cpp bad2=5.29 t1=0.201 t4=0.116 | cv bad2=12.19 t1=0.119 | py t=2.37 same=True | bm bad2=5.73
+Q Piano        D= 80 cpp bad2=11.47 t1=0.218 t4=0.105 | cv bad2=17.17 t1=0.089 | py t=2.40 same=True | bm bad2=16.73
+Q PianoL       D= 80 cpp bad2=23.32 t1=0.204 t4=0.102 | cv bad2=41.07 t1=0.110 | py t=2.22 same=True | bm bad2=30.00
+Q Pipes        D= 80 cpp bad2=10.40 t1=0.231 t4=0.110 | cv bad2=8.92 t1=0.111 | py t=2.32 same=True | bm bad2=10.66
+Q Playroom     D= 96 cpp bad2=14.26 t1=0.226 t4=0.121 | cv bad2=16.00 t1=0.100 | py t=2.52 same=True | bm bad2=19.63
+Q Playtable    D= 80 cpp bad2=13.83 t1=0.201 t4=0.098 | cv bad2=10.40 t1=0.096 | py t=1.94 same=True | bm bad2=29.03
+Q PlaytableP   D= 80 cpp bad2=7.19 t1=0.185 t4=0.098 | cv bad2=9.96 t1=0.085 | py t=2.06 same=True | bm bad2=15.48
+Q Recycle      D= 80 cpp bad2=6.25 t1=0.197 t4=0.109 | cv bad2=6.80 t1=0.101 | py t=2.23 same=True | bm bad2=9.77
+Q Shelves      D= 64 cpp bad2=29.09 t1=0.290 t4=0.101 | cv bad2=25.88 t1=0.101 | py t=1.94 same=True | bm bad2=32.30
+Q Teddy        D= 64 cpp bad2=4.81 t1=0.089 t4=0.038 | cv bad2=8.00 t1=0.042 | py t=0.88 same=True | bm bad2=6.65
+Q Vintage      D=192 cpp bad2=16.65 t1=0.375 t4=0.225 | cv bad2=36.67 t1=0.209 | py t=5.31 same=True | bm bad2=26.55
+H Adirondack   D=160 cpp bad2=10.00 t1=1.422 t4=0.817 | cv bad2=17.67 t1=0.982
+H ArtL         D=128 cpp bad2=8.56 t1=0.317 t4=0.183 | cv bad2=23.55 t1=0.186
+H Jadeplant    D=320 cpp bad2=15.36 t1=2.284 t4=1.428 | cv bad2=30.49 t1=1.480
+H Motorcycle   D=144 cpp bad2=8.57 t1=1.435 t4=0.790 | cv bad2=6.79 t1=0.858
+H MotorcycleE  D=144 cpp bad2=7.45 t1=1.472 t4=0.811 | cv bad2=24.50 t1=0.864
+H Piano        D=144 cpp bad2=15.50 t1=1.388 t4=0.758 | cv bad2=19.68 t1=0.848
+H PianoL       D=144 cpp bad2=27.64 t1=1.377 t4=0.728 | cv bad2=46.24 t1=0.735
+H Pipes        D=160 cpp bad2=11.23 t1=1.472 t4=0.846 | cv bad2=8.63 t1=0.948
+H Playroom     D=176 cpp bad2=19.82 t1=1.482 t4=0.860 | cv bad2=23.71 t1=1.062
+H Playtable    D=160 cpp bad2=40.52 t1=1.257 t4=0.713 | cv bad2=28.85 t1=0.765
+H PlaytableP   D=160 cpp bad2=11.42 t1=1.309 t4=0.741 | cv bad2=14.49 t1=0.827
+H Recycle      D=144 cpp bad2=11.20 t1=1.386 t4=0.760 | cv bad2=11.18 t1=0.857
+H Shelves      D=128 cpp bad2=43.28 t1=1.362 t4=0.706 | cv bad2=35.81 t1=0.818
+H Teddy        D=128 cpp bad2=4.79 t1=0.542 t4=0.320 | cv bad2=9.57 t1=0.315
+H Vintage      D=384 cpp bad2=26.91 t1=2.794 t4=1.743 | cv bad2=41.64 t1=1.800
+{'Q': {'bm': {'bad0.5': 29.02871095819466, 'bad1': 21.054208563514575, 'bad2': 16.41744514939601, 'bad4': 12.704068711693873, 'avgerr': 2.6207648396492003, 'rms': 7.461688772837321, 'density': 83.17088955015387, 'time_1t_total': 21.822546200011857}, 'sgm_py': {'bad0.5': 27.48744500876394, 'bad1': 17.56975882793156, 'bad2': 11.896406483424155, 'bad4': 7.972677612419212, 'avgerr': 1.68139435450236, 'rms': 5.379550711313883, 'density': 85.65450825764486, 'time_1t_total': 35.36631280009169}, 'sgm_cpp': {'bad0.5': 27.48744500876394, 'bad1': 17.56975882793156, 'bad2': 11.896406483424155, 'bad4': 7.972677612419212, 'avgerr': 1.68139435450236, 'rms': 5.379550711313883, 'density': 85.65450825764486, 'time_1t_total': 3.1528317000484094, 'time_mt_total': 1.6576420002384111}, 'opencv_sgbm': {'bad0.5': 31.249329436560856, 'bad1': 22.501524949511154, 'bad2': 17.38077759375775, 'bad4': 13.554372098413301, 'avgerr': 3.0058937509854635, 'rms': 7.685184780756632, 'density': 82.93367048387135, 'time_1t_total': 1.544210699852556, 'time_mt_total': 1.535281099844724}, 'mega_pixel_disparities': 440.004464, 'speedup_cpp_vs_py_1t': 11.217317054871234, 'speedup_cpp_vs_py_mt': 21.33531413598661, 'all_identical': True}, 'H': {'sgm_cpp': {'bad0.5': 39.48208155664291, 'bad1': 25.470188302609166, 'bad2': 17.481872288726038, 'bad4': 12.282304886324635, 'avgerr': 3.2401204188664754, 'rms': 10.147459697723388, 'density': 78.46053265741953, 'time_1t_total': 21.299490099889226, 'time_mt_total': 12.202074500150047}, 'opencv_sgbm': {'bad0.5': 38.77640015542542, 'bad1': 28.636846579905235, 'bad2': 22.85200528574242, 'bad4': 18.89717307296974, 'avgerr': 6.4718594710032145, 'rms': 16.689973163604737, 'density': 78.04876131482453, 'time_1t_total': 13.34388610033784, 'time_mt_total': 13.141840299824253}, 'mega_pixel_disparities': 3385.678464}}

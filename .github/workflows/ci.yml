@@ -1,0 +1,30 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev,build]"
+      - name: Ruff
+        run: |
+          ruff check src tests scripts
+      - name: Build the C++ module (pybind11) and run GoogleTest
+        run: |
+          cmake -S cpp -B cpp/build -DCMAKE_BUILD_TYPE=Release -DPython_EXECUTABLE=$(which python)
+          cmake --build cpp/build --parallel 2
+          ctest --test-dir cpp/build --output-on-failure
+      - name: Pytest (data-dependent tests skip themselves)
+        run: pytest -q
